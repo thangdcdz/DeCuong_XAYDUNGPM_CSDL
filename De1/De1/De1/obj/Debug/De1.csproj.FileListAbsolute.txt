@@ -1,0 +1,10 @@
+D:\Tai_lieu_hoc_tap\Ki_5\xaydungvaptungdungvoicsdl\ONTAPHOCKI\De1\De1\De1\obj\Debug\De1.csproj.AssemblyReference.cache
+D:\Tai_lieu_hoc_tap\Ki_5\xaydungvaptungdungvoicsdl\ONTAPHOCKI\De1\De1\De1\obj\Debug\De1.Form1.resources
+D:\Tai_lieu_hoc_tap\Ki_5\xaydungvaptungdungvoicsdl\ONTAPHOCKI\De1\De1\De1\obj\Debug\De1.Properties.Resources.resources
+D:\Tai_lieu_hoc_tap\Ki_5\xaydungvaptungdungvoicsdl\ONTAPHOCKI\De1\De1\De1\obj\Debug\De1.csproj.GenerateResource.cache
+D:\Tai_lieu_hoc_tap\Ki_5\xaydungvaptungdungvoicsdl\ONTAPHOCKI\De1\De1\De1\obj\Debug\De1.csproj.CoreCompileInputs.cache
+D:\Tai_lieu_hoc_tap\Ki_5\xaydungvaptungdungvoicsdl\ONTAPHOCKI\De1\De1\De1\bin\Debug\De1.exe.config
+D:\Tai_lieu_hoc_tap\Ki_5\xaydungvaptungdungvoicsdl\ONTAPHOCKI\De1\De1\De1\bin\Debug\De1.exe
+D:\Tai_lieu_hoc_tap\Ki_5\xaydungvaptungdungvoicsdl\ONTAPHOCKI\De1\De1\De1\bin\Debug\De1.pdb
+D:\Tai_lieu_hoc_tap\Ki_5\xaydungvaptungdungvoicsdl\ONTAPHOCKI\De1\De1\De1\obj\Debug\De1.exe
+D:\Tai_lieu_hoc_tap\Ki_5\xaydungvaptungdungvoicsdl\ONTAPHOCKI\De1\De1\De1\obj\Debug\De1.pdb
